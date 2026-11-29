@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-11-28T17:34:19.138Z",
+ "startedAt": "2026-11-29T17:53:28.812Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -56,7 +56,7 @@
    "name": "Craigslist hartford land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 16,
+   "rawParcels": 17,
    "errors": [],
    "notes": []
   },
@@ -65,7 +65,7 @@
    "name": "Craigslist newlondon land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 9,
+   "rawParcels": 8,
    "errors": [],
    "notes": []
   },
@@ -74,7 +74,7 @@
    "name": "Craigslist worcester land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 18,
+   "rawParcels": 17,
    "errors": [],
    "notes": []
   },
@@ -83,9 +83,11 @@
    "name": "Craigslist providence land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 18,
+   "rawParcels": 9,
    "errors": [],
-   "notes": []
+   "notes": [
+    "https://providence.craigslist.org/search/rea?query=acres: no listing lines found"
+   ]
   },
   {
    "id": "craigslist-westernmass",
@@ -101,9 +103,11 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 54,
+   "rawParcels": 44,
    "errors": [],
-   "notes": []
+   "notes": [
+    "https://hudsonvalley.craigslist.org/search/rea?query=land: no listing lines found"
+   ]
   },
   {
    "id": "craigslist-boston",
@@ -115,11 +119,11 @@
    "notes": []
   }
  ],
- "rawParcels": 278,
- "uniqueParcels": 230,
+ "rawParcels": 258,
+ "uniqueParcels": 217,
  "dropped": {
-  "smallAcres": 33,
-  "unknownAcres": 112,
+  "smallAcres": 31,
+  "unknownAcres": 104,
   "structure": 8,
   "noPrice": 2
  },
@@ -184,14 +188,14 @@
  "assessorMatchedKept": 1,
  "geocode": {
   "lookups": 0,
-  "cached": 95,
+  "cached": 91,
   "misses": 0
  },
- "insideRadius": 64,
- "outsideRadius": 2,
- "noCoordinates": 3,
+ "insideRadius": 63,
+ "outsideRadius": 1,
+ "noCoordinates": 2,
  "estimatedValues": 0,
- "finalParcels": 64,
+ "finalParcels": 63,
  "fetch": {
   "fetched": 125,
   "cached": 1,
@@ -199,6 +203,6 @@
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-11-28T17:37:15.446Z",
- "durationSeconds": 176
+ "finishedAt": "2026-11-29T17:56:26.592Z",
+ "durationSeconds": 178
 }
