@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-11-29T17:53:28.812Z",
+ "startedAt": "2026-11-30T22:37:59.686Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -12,7 +12,7 @@
    "name": "Connecticut municipal tax sales (cttaxsales.com)",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 88,
+   "rawParcels": 85,
    "errors": [],
    "notes": [
     "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -56,7 +56,7 @@
    "name": "Craigslist hartford land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 17,
+   "rawParcels": 18,
    "errors": [],
    "notes": []
   },
@@ -65,7 +65,7 @@
    "name": "Craigslist newlondon land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 8,
+   "rawParcels": 9,
    "errors": [],
    "notes": []
   },
@@ -83,11 +83,9 @@
    "name": "Craigslist providence land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 9,
+   "rawParcels": 21,
    "errors": [],
-   "notes": [
-    "https://providence.craigslist.org/search/rea?query=acres: no listing lines found"
-   ]
+   "notes": []
   },
   {
    "id": "craigslist-westernmass",
@@ -103,34 +101,32 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 44,
+   "rawParcels": 55,
    "errors": [],
-   "notes": [
-    "https://hudsonvalley.craigslist.org/search/rea?query=land: no listing lines found"
-   ]
+   "notes": []
   },
   {
    "id": "craigslist-boston",
    "name": "Craigslist boston land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 40,
+   "rawParcels": 38,
    "errors": [],
    "notes": []
   }
  ],
- "rawParcels": 258,
- "uniqueParcels": 217,
+ "rawParcels": 278,
+ "uniqueParcels": 225,
  "dropped": {
   "smallAcres": 31,
-  "unknownAcres": 104,
+  "unknownAcres": 114,
   "structure": 8,
   "noPrice": 2
  },
  "assessor": {
-  "attempted": 8,
-  "matched": 7,
-  "cards": 7,
+  "attempted": 7,
+  "matched": 6,
+  "cards": 6,
   "noTown": 0,
   "noStreet": 1,
   "noNumber": 0
@@ -142,14 +138,6 @@
    "acres": 0.12,
    "hasStructure": false,
    "assessedValue": 5200,
-   "dealType": "tax-sale"
-  },
-  {
-   "address": "39 Lee Lane",
-   "town": "Tolland",
-   "acres": 2.48,
-   "hasStructure": true,
-   "assessedValue": 355100,
    "dealType": "tax-sale"
   },
   {
@@ -188,21 +176,21 @@
  "assessorMatchedKept": 1,
  "geocode": {
   "lookups": 0,
-  "cached": 91,
+  "cached": 90,
   "misses": 0
  },
- "insideRadius": 63,
- "outsideRadius": 1,
+ "insideRadius": 61,
+ "outsideRadius": 2,
  "noCoordinates": 2,
  "estimatedValues": 0,
- "finalParcels": 63,
+ "finalParcels": 61,
  "fetch": {
-  "fetched": 125,
+  "fetched": 119,
   "cached": 1,
   "failed": 0,
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-11-29T17:56:26.592Z",
- "durationSeconds": 178
+ "finishedAt": "2026-11-30T22:40:47.279Z",
+ "durationSeconds": 168
 }
