@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-11-30T22:37:59.686Z",
+ "startedAt": "2026-12-02T06:56:31.348Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -12,7 +12,7 @@
    "name": "Connecticut municipal tax sales (cttaxsales.com)",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 85,
+   "rawParcels": 89,
    "errors": [],
    "notes": [
     "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -56,7 +56,7 @@
    "name": "Craigslist hartford land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 18,
+   "rawParcels": 16,
    "errors": [],
    "notes": []
   },
@@ -65,7 +65,7 @@
    "name": "Craigslist newlondon land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 9,
+   "rawParcels": 7,
    "errors": [],
    "notes": []
   },
@@ -74,7 +74,7 @@
    "name": "Craigslist worcester land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 17,
+   "rawParcels": 18,
    "errors": [],
    "notes": []
   },
@@ -83,7 +83,7 @@
    "name": "Craigslist providence land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 21,
+   "rawParcels": 22,
    "errors": [],
    "notes": []
   },
@@ -92,7 +92,7 @@
    "name": "Craigslist westernmass land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 35,
+   "rawParcels": 34,
    "errors": [],
    "notes": []
   },
@@ -101,7 +101,7 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 55,
+   "rawParcels": 56,
    "errors": [],
    "notes": []
   },
@@ -110,52 +110,28 @@
    "name": "Craigslist boston land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 38,
+   "rawParcels": 41,
    "errors": [],
    "notes": []
   }
  ],
- "rawParcels": 278,
- "uniqueParcels": 225,
+ "rawParcels": 283,
+ "uniqueParcels": 231,
  "dropped": {
-  "smallAcres": 31,
-  "unknownAcres": 114,
+  "smallAcres": 35,
+  "unknownAcres": 111,
   "structure": 8,
   "noPrice": 2
  },
  "assessor": {
-  "attempted": 7,
-  "matched": 6,
-  "cards": 6,
+  "attempted": 4,
+  "matched": 3,
+  "cards": 3,
   "noTown": 0,
   "noStreet": 1,
   "noNumber": 0
  },
  "droppedAfterAssessor": [
-  {
-   "address": "636 Sugar Hill Road",
-   "town": "Tolland",
-   "acres": 0.12,
-   "hasStructure": false,
-   "assessedValue": 5200,
-   "dealType": "tax-sale"
-  },
-  {
-   "address": "36 Willow Creek Drive",
-   "town": "Tolland",
-   "acres": 1.09,
-   "hasStructure": true,
-   "assessedValue": 226900,
-   "dealType": "tax-sale"
-  },
-  {
-   "address": "138 Crystal Lake Road",
-   "town": "Tolland",
-   "acres": 0.96,
-   "hasStructure": true,
-   "assessedValue": 129700,
-   "dealType": "tax-sale"
-  },
   {
    "address": "27 Pond Street",
    "town": "Sterling",
@@ -171,26 +147,34 @@
    "hasStructure": true,
    "assessedValue": 218500,
    "dealType": "tax-sale"
+  },
+  {
+   "address": "636 Sugar Hill Road",
+   "town": "Tolland",
+   "acres": 0.12,
+   "hasStructure": false,
+   "assessedValue": 5200,
+   "dealType": "tax-sale"
   }
  ],
- "assessorMatchedKept": 1,
+ "assessorMatchedKept": 0,
  "geocode": {
-  "lookups": 0,
-  "cached": 90,
+  "lookups": 8,
+  "cached": 89,
   "misses": 0
  },
- "insideRadius": 61,
- "outsideRadius": 2,
+ "insideRadius": 67,
+ "outsideRadius": 3,
  "noCoordinates": 2,
  "estimatedValues": 0,
- "finalParcels": 61,
+ "finalParcels": 67,
  "fetch": {
-  "fetched": 119,
-  "cached": 1,
+  "fetched": 116,
+  "cached": 0,
   "failed": 0,
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-11-30T22:40:47.279Z",
- "durationSeconds": 168
+ "finishedAt": "2026-12-02T06:59:21.988Z",
+ "durationSeconds": 171
 }

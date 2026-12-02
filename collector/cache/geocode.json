@@ -1157,5 +1157,53 @@
   "lng": -72.2541463,
   "name": "56, Thornbush Road, Perkins Corner, Mansfield, Capitol Planning Region, Connecticut, 06250, United States",
   "precision": "place"
+ },
+ "8 elrae drive, wolcott, ct, usa": {
+  "lat": 41.5596888,
+  "lng": -72.9751453,
+  "name": "8, Elrae Drive, Wolcott, Naugatuck Valley Planning Region, Connecticut, 06716, United States",
+  "precision": "place"
+ },
+ "12 lyman road, wolcott, ct, usa": {
+  "lat": 41.5996909,
+  "lng": -72.990573,
+  "name": "12, Lyman Road, Woodtick, Wolcott, Naugatuck Valley Planning Region, Connecticut, 06716, United States",
+  "precision": "place"
+ },
+ "21 garrigus court, wolcott, ct, usa": {
+  "lat": 41.5551991,
+  "lng": -72.9751488,
+  "name": "21, Garrigus Court, Woodtick, Wolcott, Naugatuck Valley Planning Region, Connecticut, 06716, United States",
+  "precision": "place"
+ },
+ "36 wilson road, wolcott, ct, usa": {
+  "lat": 41.618643,
+  "lng": -72.9624214,
+  "name": "36, Wilson Road, Wolcott, Naugatuck Valley Planning Region, Connecticut, 06716, United States",
+  "precision": "place"
+ },
+ "58 brookdale street, wolcott, ct, usa": {
+  "lat": 41.6043196,
+  "lng": -72.9895918,
+  "name": "58, Brookdale Street, Wolcott, Naugatuck Valley Planning Region, Connecticut, 06716, United States",
+  "precision": "place"
+ },
+ "70 finch road, wolcott, ct, usa": {
+  "lat": 41.5699964,
+  "lng": -72.9877151,
+  "name": "70, Finch Road, Woodtick, Wolcott, Naugatuck Valley Planning Region, Connecticut, 06716, United States",
+  "precision": "place"
+ },
+ "143 wolcott road, wolcott, ct, usa": {
+  "lat": 41.579257,
+  "lng": -72.9972542,
+  "name": "143, Wolcott Road, Woodtick, Wolcott, Naugatuck Valley Planning Region, Connecticut, 06716, United States",
+  "precision": "place"
+ },
+ "303 spindle hill road, wolcott, ct, usa": {
+  "lat": 41.6114742,
+  "lng": -73.0060459,
+  "name": "303, Spindle Hill Road, Wolcott, Naugatuck Valley Planning Region, Connecticut, 06716, United States",
+  "precision": "place"
  }
 }
