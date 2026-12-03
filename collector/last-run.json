@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-02T06:56:31.348Z",
+ "startedAt": "2026-12-03T11:38:35.627Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -56,7 +56,7 @@
    "name": "Craigslist hartford land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 16,
+   "rawParcels": 18,
    "errors": [],
    "notes": []
   },
@@ -65,7 +65,7 @@
    "name": "Craigslist newlondon land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 7,
+   "rawParcels": 9,
    "errors": [],
    "notes": []
   },
@@ -83,7 +83,7 @@
    "name": "Craigslist providence land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 22,
+   "rawParcels": 21,
    "errors": [],
    "notes": []
   },
@@ -101,7 +101,7 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 56,
+   "rawParcels": 61,
    "errors": [],
    "notes": []
   },
@@ -110,15 +110,15 @@
    "name": "Craigslist boston land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 41,
+   "rawParcels": 42,
    "errors": [],
    "notes": []
   }
  ],
- "rawParcels": 283,
- "uniqueParcels": 231,
+ "rawParcels": 292,
+ "uniqueParcels": 235,
  "dropped": {
-  "smallAcres": 35,
+  "smallAcres": 37,
   "unknownAcres": 111,
   "structure": 8,
   "noPrice": 2
@@ -159,15 +159,15 @@
  ],
  "assessorMatchedKept": 0,
  "geocode": {
-  "lookups": 8,
-  "cached": 89,
-  "misses": 0
+  "lookups": 2,
+  "cached": 99,
+  "misses": 2
  },
- "insideRadius": 67,
+ "insideRadius": 68,
  "outsideRadius": 3,
- "noCoordinates": 2,
+ "noCoordinates": 3,
  "estimatedValues": 0,
- "finalParcels": 67,
+ "finalParcels": 68,
  "fetch": {
   "fetched": 116,
   "cached": 0,
@@ -175,6 +175,6 @@
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-12-02T06:59:21.988Z",
- "durationSeconds": 171
+ "finishedAt": "2026-12-03T11:41:19.132Z",
+ "durationSeconds": 164
 }
