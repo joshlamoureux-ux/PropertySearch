@@ -1207,5 +1207,30 @@
   "precision": "place"
  },
  "land 7.5 acres - 0 tevins way -, $789,000 bristol, ct, usa": null,
- "$789,000 bristol, ct, usa": null
+ "$789,000 bristol, ct, usa": null,
+ "7 central avenue, clinton, ct, usa": {
+  "lat": 41.2801833,
+  "lng": -72.5280124,
+  "name": "7, Central Avenue, Clinton, Lower Connecticut River Valley Planning Region, Connecticut, 06413, United States",
+  "precision": "place"
+ },
+ "10 n high street, clinton, ct, usa": {
+  "lat": 41.2816248,
+  "lng": -72.533912,
+  "name": "10, North High Street, Clinton, Lower Connecticut River Valley Planning Region, Connecticut, 06413, United States",
+  "precision": "place"
+ },
+ "22 high street, clinton, ct, usa": {
+  "lat": 41.2801322,
+  "lng": -72.5271879,
+  "name": "22, High Street, Clinton, Lower Connecticut River Valley Planning Region, Connecticut, 06413, United States",
+  "precision": "place"
+ },
+ "land! 6 acres with driveway and open homesite! private!, north adams, ma, usa": null,
+ "north adams, ma, usa": {
+  "lat": 42.6990349,
+  "lng": -73.1118997,
+  "name": "North Adams, Berkshire County, Massachusetts, 01247, United States",
+  "precision": "town"
+ }
 }

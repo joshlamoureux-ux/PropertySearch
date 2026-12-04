@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-03T11:38:35.627Z",
+ "startedAt": "2026-12-04T18:00:16.659Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -12,7 +12,7 @@
    "name": "Connecticut municipal tax sales (cttaxsales.com)",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 89,
+   "rawParcels": 101,
    "errors": [],
    "notes": [
     "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -56,7 +56,7 @@
    "name": "Craigslist hartford land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 18,
+   "rawParcels": 17,
    "errors": [],
    "notes": []
   },
@@ -65,7 +65,7 @@
    "name": "Craigslist newlondon land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 9,
+   "rawParcels": 8,
    "errors": [],
    "notes": []
   },
@@ -74,7 +74,7 @@
    "name": "Craigslist worcester land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 18,
+   "rawParcels": 16,
    "errors": [],
    "notes": []
   },
@@ -92,7 +92,7 @@
    "name": "Craigslist westernmass land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 34,
+   "rawParcels": 36,
    "errors": [],
    "notes": []
   },
@@ -101,7 +101,7 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 61,
+   "rawParcels": 59,
    "errors": [],
    "notes": []
   },
@@ -110,16 +110,16 @@
    "name": "Craigslist boston land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 42,
+   "rawParcels": 38,
    "errors": [],
    "notes": []
   }
  ],
- "rawParcels": 292,
- "uniqueParcels": 235,
+ "rawParcels": 296,
+ "uniqueParcels": 241,
  "dropped": {
-  "smallAcres": 37,
-  "unknownAcres": 111,
+  "smallAcres": 38,
+  "unknownAcres": 104,
   "structure": 8,
   "noPrice": 2
  },
@@ -159,22 +159,22 @@
  ],
  "assessorMatchedKept": 0,
  "geocode": {
-  "lookups": 2,
-  "cached": 99,
-  "misses": 2
+  "lookups": 5,
+  "cached": 108,
+  "misses": 1
  },
- "insideRadius": 68,
+ "insideRadius": 80,
  "outsideRadius": 3,
  "noCoordinates": 3,
  "estimatedValues": 0,
- "finalParcels": 68,
+ "finalParcels": 80,
  "fetch": {
-  "fetched": 116,
+  "fetched": 128,
   "cached": 0,
   "failed": 0,
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-12-03T11:41:19.132Z",
- "durationSeconds": 164
+ "finishedAt": "2026-12-04T18:03:23.483Z",
+ "durationSeconds": 187
 }
