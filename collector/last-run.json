@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-04T18:00:16.659Z",
+ "startedAt": "2026-12-05T18:01:25.494Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -12,7 +12,7 @@
    "name": "Connecticut municipal tax sales (cttaxsales.com)",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 101,
+   "rawParcels": 99,
    "errors": [],
    "notes": [
     "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -65,7 +65,7 @@
    "name": "Craigslist newlondon land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 8,
+   "rawParcels": 10,
    "errors": [],
    "notes": []
   },
@@ -83,7 +83,7 @@
    "name": "Craigslist providence land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 21,
+   "rawParcels": 20,
    "errors": [],
    "notes": []
   },
@@ -101,7 +101,7 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 59,
+   "rawParcels": 55,
    "errors": [],
    "notes": []
   },
@@ -110,16 +110,16 @@
    "name": "Craigslist boston land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 38,
+   "rawParcels": 40,
    "errors": [],
    "notes": []
   }
  ],
- "rawParcels": 296,
- "uniqueParcels": 241,
+ "rawParcels": 293,
+ "uniqueParcels": 237,
  "dropped": {
-  "smallAcres": 38,
-  "unknownAcres": 104,
+  "smallAcres": 39,
+  "unknownAcres": 101,
   "structure": 8,
   "noPrice": 2
  },
@@ -159,22 +159,22 @@
  ],
  "assessorMatchedKept": 0,
  "geocode": {
-  "lookups": 5,
-  "cached": 108,
-  "misses": 1
+  "lookups": 0,
+  "cached": 110,
+  "misses": 0
  },
- "insideRadius": 80,
+ "insideRadius": 78,
  "outsideRadius": 3,
  "noCoordinates": 3,
  "estimatedValues": 0,
- "finalParcels": 80,
+ "finalParcels": 78,
  "fetch": {
-  "fetched": 128,
+  "fetched": 126,
   "cached": 0,
   "failed": 0,
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-12-04T18:03:23.483Z",
- "durationSeconds": 187
+ "finishedAt": "2026-12-05T18:04:22.701Z",
+ "durationSeconds": 177
 }
