@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-06T17:54:24.858Z",
+ "startedAt": "2026-12-07T22:54:28.802Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -12,7 +12,7 @@
    "name": "Connecticut municipal tax sales (cttaxsales.com)",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 99,
+   "rawParcels": 130,
    "errors": [],
    "notes": [
     "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -56,7 +56,7 @@
    "name": "Craigslist hartford land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 16,
+   "rawParcels": 17,
    "errors": [],
    "notes": []
   },
@@ -65,7 +65,7 @@
    "name": "Craigslist newlondon land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 10,
+   "rawParcels": 8,
    "errors": [],
    "notes": []
   },
@@ -74,7 +74,7 @@
    "name": "Craigslist worcester land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 15,
+   "rawParcels": 13,
    "errors": [],
    "notes": []
   },
@@ -92,7 +92,7 @@
    "name": "Craigslist westernmass land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 36,
+   "rawParcels": 40,
    "errors": [],
    "notes": []
   },
@@ -101,7 +101,7 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 55,
+   "rawParcels": 73,
    "errors": [],
    "notes": []
   },
@@ -110,18 +110,18 @@
    "name": "Craigslist boston land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 44,
+   "rawParcels": 42,
    "errors": [],
    "notes": []
   }
  ],
- "rawParcels": 295,
- "uniqueParcels": 238,
+ "rawParcels": 343,
+ "uniqueParcels": 277,
  "dropped": {
-  "smallAcres": 39,
-  "unknownAcres": 102,
+  "smallAcres": 45,
+  "unknownAcres": 100,
   "structure": 8,
-  "noPrice": 2
+  "noPrice": 3
  },
  "assessor": {
   "attempted": 4,
@@ -159,22 +159,22 @@
  ],
  "assessorMatchedKept": 0,
  "geocode": {
-  "lookups": 0,
-  "cached": 110,
-  "misses": 0
+  "lookups": 34,
+  "cached": 117,
+  "misses": 7
  },
- "insideRadius": 78,
- "outsideRadius": 3,
- "noCoordinates": 3,
- "estimatedValues": 0,
- "finalParcels": 78,
+ "insideRadius": 108,
+ "outsideRadius": 6,
+ "noCoordinates": 4,
+ "estimatedValues": 8,
+ "finalParcels": 108,
  "fetch": {
-  "fetched": 126,
+  "fetched": 157,
   "cached": 0,
   "failed": 0,
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-12-06T17:57:21.842Z",
- "durationSeconds": 177
+ "finishedAt": "2026-12-07T22:58:48.320Z",
+ "durationSeconds": 260
 }

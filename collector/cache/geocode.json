@@ -1232,5 +1232,174 @@
   "lng": -73.1118997,
   "name": "North Adams, Berkshire County, Massachusetts, 01247, United States",
   "precision": "town"
+ },
+ "4 starr place, east hampton, ct, usa": {
+  "lat": 41.5765793,
+  "lng": -72.4994963,
+  "name": "4, Starr Place, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "242 east high street, east hampton, ct, usa": {
+  "lat": 41.605764,
+  "lng": -72.4828048,
+  "name": "242, East High Street, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "242r east high street, east hampton, ct, usa": {
+  "lat": 41.5940275,
+  "lng": -72.4900065,
+  "name": "East High Street, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "trunk"
+ },
+ "41 east high street and 0 west point road, east hampton, ct, usa": null,
+ "212 lake drive, east hampton, ct, usa": {
+  "lat": 41.6024923,
+  "lng": -72.4891765,
+  "name": "212, Lake Drive, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "6 meeks point road, east hampton, ct, usa": {
+  "lat": 41.5917327,
+  "lng": -72.4935434,
+  "name": "6, Meeks Point Road, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "38 forest street, east hampton, ct, usa": {
+  "lat": 41.5701933,
+  "lng": -72.5081291,
+  "name": "38, Forest Street, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "21 holly drive, east hampton, ct, usa": {
+  "lat": 41.5697548,
+  "lng": -72.4886451,
+  "name": "21, Holly Drive, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "4 sunset drive, east hampton, ct, usa": {
+  "lat": 41.5715447,
+  "lng": -72.4911404,
+  "name": "4, Sunset Drive, Belltown Historic District, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "22 colchester avenue, east hampton, ct, usa": {
+  "lat": 41.5674503,
+  "lng": -72.4929296,
+  "name": "22, Colchester Avenue, Belltown Historic District, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "47 mallard cv and 29a mallard cv garage, east hampton, ct, usa": null,
+ "9 whittier road, east hampton, ct, usa": {
+  "lat": 41.5942484,
+  "lng": -72.4909937,
+  "name": "9, Whittier Road, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "41 tarragon drive, east hampton, ct, usa": {
+  "lat": 41.5804338,
+  "lng": -72.5243991,
+  "name": "41, Tarragon Drive, Spice Hill, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "39 stevenson road, east hampton, ct, usa": {
+  "lat": 41.5934022,
+  "lng": -72.4945082,
+  "name": "39, Stevenson Road, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "14 bevin boulevard, east hampton, ct, usa": {
+  "lat": 41.5789103,
+  "lng": -72.5017351,
+  "name": "14, Bevin Boulevard, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "124 and 0 collie brook road, east hampton, ct, usa": null,
+ "130 wopowog road, east hampton, ct, usa": {
+  "lat": 41.5427195,
+  "lng": -72.4828747,
+  "name": "130, Wopowog Road, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "85 north main street, unit 37 a/k/a unit b-22, east hampton, ct, usa": null,
+ "7 old coach road, east hampton, ct, usa": {
+  "lat": 41.5639389,
+  "lng": -72.5168411,
+  "name": "7, Old Coach Road, Skinnerville, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "36 chestnut hill road, east hampton, ct, usa": {
+  "lat": 41.5598322,
+  "lng": -72.5267854,
+  "name": "36, Chestnut Hill Road, Skinnerville, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "18 lake boulevard, east hampton, ct, usa": {
+  "lat": 41.5924089,
+  "lng": -72.5111276,
+  "name": "18, Lake Boulevard, Lake Pocotopaug, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "59 royal oaks avenue, east hampton, ct, usa": {
+  "lat": 41.5736873,
+  "lng": -72.4842733,
+  "name": "59, Royal Oaks Avenue, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "302 lake vista drive, east hampton, ct, usa": {
+  "lat": 41.590244,
+  "lng": -72.4913627,
+  "name": "302 F, Lake Vista Drive, Lake View, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "33 south main street, east hampton, ct, usa": {
+  "lat": 41.562977,
+  "lng": -72.495444,
+  "name": "33, South Main Street, Belltown Historic District, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "16 namonee trail, east hampton, ct, usa": {
+  "lat": 41.5991483,
+  "lng": -72.4897694,
+  "name": "16, Namonee Trail, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "9 colchester avenue, east hampton, ct, usa": {
+  "lat": 41.5677258,
+  "lng": -72.4959457,
+  "name": "9, Colchester Avenue, Belltown Historic District, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "7 aldens crossing road, east hampton, ct, usa": null,
+ "40 colchester avenue, east hampton, ct, usa": {
+  "lat": 41.5674118,
+  "lng": -72.4892684,
+  "name": "40, Colchester Avenue, Belltown Historic District, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "57 bay road, east hampton, ct, usa": {
+  "lat": 41.6024738,
+  "lng": -72.4949688,
+  "name": "57, Bay Road, Lake Pocotopaug, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "14 fairlawn avenue, east hampton, ct, usa": {
+  "lat": 41.5850161,
+  "lng": -72.5106395,
+  "name": "14, Fairlawn Avenue, East Hampton, Lower Connecticut River Valley Planning Region, Connecticut, 06424, United States",
+  "precision": "place"
+ },
+ "5.27 acre lot level/wooded, spring fed well, electric, rvs ok, 2hr/nyc, hurleyville, ny, usa": null,
+ "hurleyville, ny, usa": {
+  "lat": 41.7427025,
+  "lng": -74.6764504,
+  "name": "Hurleyville, Loch Sheldrake, Town of Fallsburg, Sullivan County, New York, United States",
+  "precision": "census"
+ },
+ "6.54 acre part clear/wooded -, no zoning! level, brook, 3+ hrs/nyc, bainbridge, ny, usa": null,
+ "bainbridge, ny, usa": {
+  "lat": 42.2935152,
+  "lng": -75.4792592,
+  "name": "Village of Bainbridge, Town of Bainbridge, Chenango County, New York, 13733, United States",
+  "precision": "village"
  }
 }
