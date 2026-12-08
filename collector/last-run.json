@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-07T22:54:28.802Z",
+ "startedAt": "2026-12-08T21:23:24.453Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -12,7 +12,7 @@
    "name": "Connecticut municipal tax sales (cttaxsales.com)",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 130,
+   "rawParcels": 128,
    "errors": [],
    "notes": [
     "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -56,7 +56,7 @@
    "name": "Craigslist hartford land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 17,
+   "rawParcels": 15,
    "errors": [],
    "notes": []
   },
@@ -83,7 +83,7 @@
    "name": "Craigslist providence land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 20,
+   "rawParcels": 21,
    "errors": [],
    "notes": []
   },
@@ -101,7 +101,7 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 73,
+   "rawParcels": 75,
    "errors": [],
    "notes": []
   },
@@ -115,11 +115,11 @@
    "notes": []
   }
  ],
- "rawParcels": 343,
- "uniqueParcels": 277,
+ "rawParcels": 342,
+ "uniqueParcels": 274,
  "dropped": {
   "smallAcres": 45,
-  "unknownAcres": 100,
+  "unknownAcres": 99,
   "structure": 8,
   "noPrice": 3
  },
@@ -159,22 +159,22 @@
  ],
  "assessorMatchedKept": 0,
  "geocode": {
-  "lookups": 34,
-  "cached": 117,
-  "misses": 7
+  "lookups": 0,
+  "cached": 149,
+  "misses": 0
  },
- "insideRadius": 108,
+ "insideRadius": 106,
  "outsideRadius": 6,
  "noCoordinates": 4,
  "estimatedValues": 8,
- "finalParcels": 108,
+ "finalParcels": 106,
  "fetch": {
-  "fetched": 157,
+  "fetched": 155,
   "cached": 0,
   "failed": 0,
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-12-07T22:58:48.320Z",
- "durationSeconds": 260
+ "finishedAt": "2026-12-08T21:27:05.215Z",
+ "durationSeconds": 221
 }
