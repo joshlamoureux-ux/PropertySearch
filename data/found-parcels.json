@@ -1,6 +1,6 @@
 {
  "meta": {
-  "ranAt": "2026-12-16T04:23:38.216Z",
+  "ranAt": "2026-12-16T19:31:24.924Z",
   "base": "ashford-ct",
   "baseLabel": "Ashford, CT",
   "radiusMiles": 100,
@@ -12,7 +12,7 @@
     "id": "ct-tax-sales",
     "name": "Connecticut municipal tax sales (cttaxsales.com)",
     "pages": 2,
-    "parcels": 112,
+    "parcels": 111,
     "errors": 0,
     "notes": [
      "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -74,7 +74,7 @@
     "id": "craigslist-providence",
     "name": "Craigslist providence land",
     "pages": 2,
-    "parcels": 20,
+    "parcels": 18,
     "errors": 0,
     "notes": []
    },
@@ -82,7 +82,7 @@
     "id": "craigslist-westernmass",
     "name": "Craigslist westernmass land",
     "pages": 2,
-    "parcels": 35,
+    "parcels": 37,
     "errors": 0,
     "notes": []
    },
@@ -90,7 +90,7 @@
     "id": "craigslist-hudsonvalley",
     "name": "Craigslist hudsonvalley land",
     "pages": 2,
-    "parcels": 85,
+    "parcels": 84,
     "errors": 0,
     "notes": []
    },
@@ -104,11 +104,11 @@
    }
   ],
   "totals": {
-   "raw": 325,
-   "unique": 258,
-   "insideRadius": 89,
+   "raw": 323,
+   "unique": 253,
+   "insideRadius": 87,
    "noCoordinates": 3,
-   "written": 89
+   "written": 87
   }
  },
  "parcels": [
@@ -1301,33 +1301,6 @@
    "distanceMiles": 29
   },
   {
-   "address": "130 Wopowog Road",
-   "town": "East Hampton",
-   "county": null,
-   "state": "CT",
-   "parcelId": null,
-   "acres": null,
-   "askingPrice": 15082,
-   "priceKind": "taxes-due",
-   "assessedValue": null,
-   "hasStructure": null,
-   "saleDate": "2027-02-23",
-   "url": "https://cttaxsales.com/wp-content/uploads/2026/12/130-Wopowog-Road-East-Hampton-CT.pdf",
-   "dealType": "tax-sale",
-   "notes": "Auction at East Hampton Town Hall, 1 Community Drive, East Hampton CT. Six-month redemption period after sale",
-   "source": "Connecticut municipal tax sales (cttaxsales.com)",
-   "sourceId": "ct-tax-sales",
-   "id": "f_6d993ff8863c",
-   "isFound": true,
-   "foundOn": "https://cttaxsales.com/wp-content/uploads/2026/12/130-Wopowog-Road-East-Hampton-CT.pdf",
-   "firstSeen": "2026-12-16",
-   "acresUnknown": true,
-   "lat": 41.5427195,
-   "lng": -72.4828747,
-   "geoPrecision": "address",
-   "distanceMiles": 29.5
-  },
-  {
    "address": "7 Old Coach Road",
    "town": "East Hampton",
    "county": null,
@@ -1644,32 +1617,6 @@
    "id": "f_d39583f2d7a3",
    "isFound": true,
    "foundOn": "https://www.craigslist.org/view/d/stonington-country-living-on-729/cbMhX7EhePxd3d9HDZnJq4",
-   "firstSeen": "2026-12-16",
-   "lat": 41.3359,
-   "lng": -71.9057,
-   "geoPrecision": "town",
-   "distanceMiles": 38.8
-  },
-  {
-   "address": "Country Living on 7.29 Private Acres with a Pond",
-   "town": "Stonington",
-   "county": null,
-   "state": "CT",
-   "parcelId": null,
-   "acres": 7.29,
-   "askingPrice": 239500,
-   "priceKind": "list-price",
-   "assessedValue": null,
-   "hasStructure": false,
-   "saleDate": "",
-   "url": "https://www.craigslist.org/view/d/stonington-country-living-on-729/qYuGYHeqeoujyneMXgayhW",
-   "dealType": "fsbo",
-   "notes": "Craigslist; town is the poster's location label, confirm on the listing",
-   "source": "Craigslist boston land",
-   "sourceId": "craigslist-boston",
-   "id": "f_9c4026551d07",
-   "isFound": true,
-   "foundOn": "https://www.craigslist.org/view/d/stonington-country-living-on-729/qYuGYHeqeoujyneMXgayhW",
    "firstSeen": "2026-12-16",
    "lat": 41.3359,
    "lng": -71.9057,
