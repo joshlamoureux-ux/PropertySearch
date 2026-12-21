@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-20T15:15:41.328Z",
+ "startedAt": "2026-12-21T18:59:51.248Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -12,7 +12,7 @@
    "name": "Connecticut municipal tax sales (cttaxsales.com)",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 106,
+   "rawParcels": 104,
    "errors": [],
    "notes": [
     "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -83,7 +83,7 @@
    "name": "Craigslist providence land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 21,
+   "rawParcels": 19,
    "errors": [],
    "notes": []
   },
@@ -92,7 +92,7 @@
    "name": "Craigslist westernmass land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 35,
+   "rawParcels": 37,
    "errors": [],
    "notes": []
   },
@@ -101,7 +101,7 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 74,
+   "rawParcels": 80,
    "errors": [],
    "notes": []
   },
@@ -110,16 +110,16 @@
    "name": "Craigslist boston land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 24,
+   "rawParcels": 29,
    "errors": [],
    "notes": []
   }
  ],
- "rawParcels": 298,
- "uniqueParcels": 234,
+ "rawParcels": 307,
+ "uniqueParcels": 238,
  "dropped": {
-  "smallAcres": 44,
-  "unknownAcres": 88,
+  "smallAcres": 43,
+  "unknownAcres": 95,
   "structure": 4,
   "noPrice": 3
  },
@@ -160,21 +160,21 @@
  "assessorMatchedKept": 0,
  "geocode": {
   "lookups": 0,
-  "cached": 117,
+  "cached": 115,
   "misses": 0
  },
- "insideRadius": 84,
+ "insideRadius": 82,
  "outsideRadius": 5,
  "noCoordinates": 3,
  "estimatedValues": 7,
- "finalParcels": 84,
+ "finalParcels": 82,
  "fetch": {
-  "fetched": 133,
+  "fetched": 131,
   "cached": 0,
   "failed": 0,
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-12-20T15:18:49.551Z",
- "durationSeconds": 188
+ "finishedAt": "2026-12-21T19:03:00.145Z",
+ "durationSeconds": 189
 }
