@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-21T18:59:51.248Z",
+ "startedAt": "2026-12-22T16:49:37.161Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -12,7 +12,7 @@
    "name": "Connecticut municipal tax sales (cttaxsales.com)",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 104,
+   "rawParcels": 103,
    "errors": [],
    "notes": [
     "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -56,7 +56,7 @@
    "name": "Craigslist hartford land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 17,
+   "rawParcels": 18,
    "errors": [],
    "notes": []
   },
@@ -83,7 +83,7 @@
    "name": "Craigslist providence land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 19,
+   "rawParcels": 22,
    "errors": [],
    "notes": []
   },
@@ -92,7 +92,7 @@
    "name": "Craigslist westernmass land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 37,
+   "rawParcels": 30,
    "errors": [],
    "notes": []
   },
@@ -101,7 +101,7 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 80,
+   "rawParcels": 82,
    "errors": [],
    "notes": []
   },
@@ -110,18 +110,18 @@
    "name": "Craigslist boston land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 29,
+   "rawParcels": 28,
    "errors": [],
    "notes": []
   }
  ],
- "rawParcels": 307,
- "uniqueParcels": 238,
+ "rawParcels": 304,
+ "uniqueParcels": 241,
  "dropped": {
-  "smallAcres": 43,
-  "unknownAcres": 95,
+  "smallAcres": 46,
+  "unknownAcres": 98,
   "structure": 4,
-  "noPrice": 3
+  "noPrice": 1
  },
  "assessor": {
   "attempted": 4,
@@ -160,21 +160,21 @@
  "assessorMatchedKept": 0,
  "geocode": {
   "lookups": 0,
-  "cached": 115,
+  "cached": 114,
   "misses": 0
  },
- "insideRadius": 82,
+ "insideRadius": 81,
  "outsideRadius": 5,
  "noCoordinates": 3,
  "estimatedValues": 7,
- "finalParcels": 82,
+ "finalParcels": 81,
  "fetch": {
-  "fetched": 131,
+  "fetched": 130,
   "cached": 0,
   "failed": 0,
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-12-21T19:03:00.145Z",
- "durationSeconds": 189
+ "finishedAt": "2026-12-22T16:52:43.559Z",
+ "durationSeconds": 186
 }
