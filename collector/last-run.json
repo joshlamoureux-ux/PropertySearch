@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-23T16:39:01.872Z",
+ "startedAt": "2026-12-24T16:31:12.005Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -12,7 +12,7 @@
    "name": "Connecticut municipal tax sales (cttaxsales.com)",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 102,
+   "rawParcels": 101,
    "errors": [],
    "notes": [
     "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -56,7 +56,7 @@
    "name": "Craigslist hartford land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 18,
+   "rawParcels": 17,
    "errors": [],
    "notes": []
   },
@@ -74,7 +74,7 @@
    "name": "Craigslist worcester land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 10,
+   "rawParcels": 11,
    "errors": [],
    "notes": []
   },
@@ -83,7 +83,7 @@
    "name": "Craigslist providence land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 21,
+   "rawParcels": 20,
    "errors": [],
    "notes": []
   },
@@ -101,7 +101,7 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 79,
+   "rawParcels": 78,
    "errors": [],
    "notes": []
   },
@@ -110,16 +110,16 @@
    "name": "Craigslist boston land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 28,
+   "rawParcels": 33,
    "errors": [],
    "notes": []
   }
  ],
- "rawParcels": 297,
+ "rawParcels": 299,
  "uniqueParcels": 237,
  "dropped": {
   "smallAcres": 44,
-  "unknownAcres": 98,
+  "unknownAcres": 96,
   "structure": 4,
   "noPrice": 1
  },
@@ -160,21 +160,21 @@
  "assessorMatchedKept": 0,
  "geocode": {
   "lookups": 0,
-  "cached": 111,
+  "cached": 116,
   "misses": 0
  },
  "insideRadius": 80,
- "outsideRadius": 4,
+ "outsideRadius": 6,
  "noCoordinates": 3,
- "estimatedValues": 6,
+ "estimatedValues": 7,
  "finalParcels": 80,
  "fetch": {
-  "fetched": 129,
+  "fetched": 128,
   "cached": 0,
   "failed": 0,
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-12-23T16:42:03.924Z",
- "durationSeconds": 182
+ "finishedAt": "2026-12-24T16:34:11.970Z",
+ "durationSeconds": 180
 }
