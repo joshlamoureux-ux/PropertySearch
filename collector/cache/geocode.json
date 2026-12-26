@@ -1404,5 +1404,12 @@
  },
  "152 chohees trail, 536 weekeepeemee road, and related lots, woodbury, ct, usa": null,
  "2 bed duplex 6 acres cash, large garage sites: 23 acres1,500, $250,000 pownal vt, ma, usa": null,
- "large garage sites: 23 acres1,500, $250,000 pownal vt, ma, usa": null
+ "large garage sites: 23 acres1,500, $250,000 pownal vt, ma, usa": null,
+ "64.7 acres open land, barton, ma, usa": null,
+ "barton, ma, usa": {
+  "lat": 37.5040024,
+  "lng": -94.3620755,
+  "name": "Barton County, Missouri, United States",
+  "precision": "county"
+ }
 }
