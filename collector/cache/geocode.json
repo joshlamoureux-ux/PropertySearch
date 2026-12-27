@@ -1411,5 +1411,13 @@
   "lng": -94.3620755,
   "name": "Barton County, Missouri, United States",
   "precision": "county"
- }
+ },
+ "64.7 acres open land (barton), duck pond road, barton, vt, usa": null,
+ "duck pond road, barton, vt, usa": {
+  "lat": 44.7209856,
+  "lng": -72.1652259,
+  "name": "Duck Pond Road, Barton, Orleans County, Vermont, 05822, United States",
+  "precision": "unclassified"
+ },
+ "64.7 acres of private open/wooded land., duck pond road, barton, vt, usa": null
 }
