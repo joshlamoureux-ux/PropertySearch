@@ -1419,5 +1419,147 @@
   "name": "Duck Pond Road, Barton, Orleans County, Vermont, 05822, United States",
   "precision": "unclassified"
  },
- "64.7 acres of private open/wooded land., duck pond road, barton, vt, usa": null
+ "64.7 acres of private open/wooded land., duck pond road, barton, vt, usa": null,
+ "54 meadow road a/k/a 54 meadowood road, mansfield, ct, usa": null,
+ "0 ledge road, winchester, ct, usa": null,
+ "winchester, ct, usa": {
+  "lat": 41.918742,
+  "lng": -73.1045003,
+  "name": "Winchester, Northwest Hills Planning Region, Connecticut, United States",
+  "precision": "city"
+ },
+ "108 riverton road, winchester, ct, usa": {
+  "lat": 41.9493498,
+  "lng": -73.0430987,
+  "name": "108, Riverton Road, Nelsons Corner, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "118 west road, winchester, ct, usa": {
+  "lat": 41.9010001,
+  "lng": -73.1370364,
+  "name": "118, West Road, Winchester Center, Winchester, Northwest Hills Planning Region, Connecticut, 06094, United States",
+  "precision": "place"
+ },
+ "127 alpha avenue, winchester, ct, usa": {
+  "lat": 41.9134735,
+  "lng": -73.0832854,
+  "name": "127, Alpha Avenue, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "137 alpha avenue, winchester, ct, usa": {
+  "lat": 41.9135661,
+  "lng": -73.0850081,
+  "name": "137, Alpha Avenue, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "137 and 139 carey avenue, winchester, ct, usa": null,
+ "141 carey avenue, winchester, ct, usa": {
+  "lat": 41.914123,
+  "lng": -73.0820828,
+  "name": "141, Carey Avenue, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "143 alpha avenue, winchester, ct, usa": {
+  "lat": 41.9136856,
+  "lng": -73.0856576,
+  "name": "143, Alpha Avenue, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "151 alpha avenue, winchester, ct, usa": {
+  "lat": 41.9138324,
+  "lng": -73.0864406,
+  "name": "151, Alpha Avenue, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "157 lincoln avenue, winchester, ct, usa": {
+  "lat": 41.9145719,
+  "lng": -73.0830181,
+  "name": "157, Lincoln Avenue, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "159 lincoln avenue, winchester, ct, usa": {
+  "lat": 41.9146135,
+  "lng": -73.0833077,
+  "name": "159, Lincoln Avenue, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "205 birch street, winchester, ct, usa": {
+  "lat": 41.9156576,
+  "lng": -73.0855468,
+  "name": "205, Birch Street, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "309 bayview road, winchester, ct, usa": null,
+ "310 ledge road, winchester, ct, usa": null,
+ "313 white oak trail, winchester, ct, usa": {
+  "lat": 41.912955,
+  "lng": -73.0853268,
+  "name": "313, White Oak Trail, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "318 white oak trail, winchester, ct, usa": {
+  "lat": 41.9134521,
+  "lng": -73.0858611,
+  "name": "318, White Oak Trail, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "321 colebrook road, winchester, ct, usa": {
+  "lat": 41.9555794,
+  "lng": -73.1050302,
+  "name": "321, Colebrook Road, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "322 joan road, winchester, ct, usa": {
+  "lat": 41.9140047,
+  "lng": -73.0881368,
+  "name": "322, Joan Road, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "326 dedham road, winchester, ct, usa": null,
+ "327 norcross road, winchester, ct, usa": {
+  "lat": 41.9119495,
+  "lng": -73.0874517,
+  "name": "327, Norcross Road, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "330 tiffany road, winchester, ct, usa": null,
+ "332 roosevelt trail, winchester, ct, usa": {
+  "lat": 41.9095757,
+  "lng": -73.0888049,
+  "name": "332, Roosevelt Trail, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "334 and 0 norwood road, winchester, ct, usa": null,
+ "358 norwood road, winchester, ct, usa": {
+  "lat": 41.9100756,
+  "lng": -73.088002,
+  "name": "358, Norwood Road, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "503 north main street, winchester, ct, usa": {
+  "lat": 41.9454165,
+  "lng": -73.0517433,
+  "name": "503, North Main Street, Nelsons Corner, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "605 wynne road, winchester, ct, usa": {
+  "lat": 41.8959325,
+  "lng": -73.0868494,
+  "name": "605, Wynne Road, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "608 philmar road, winchester, ct, usa": null,
+ "613 wynne road, winchester, ct, usa": {
+  "lat": 41.8951521,
+  "lng": -73.0865708,
+  "name": "613, Wynne Road, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ },
+ "626 philmar road, winchester, ct, usa": null,
+ "632 jewell road, winchester, ct, usa": {
+  "lat": 41.8907484,
+  "lng": -73.0890266,
+  "name": "632, Jewell Road, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
+  "precision": "place"
+ }
 }
