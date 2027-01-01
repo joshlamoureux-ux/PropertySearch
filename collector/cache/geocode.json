@@ -1561,5 +1561,12 @@
   "lng": -73.0890266,
   "name": "632, Jewell Road, Winsted, Winchester, Northwest Hills Planning Region, Connecticut, 06098, United States",
   "precision": "place"
+ },
+ "5 bedroom new build log cabin on 10 acres, middlefield, ma, usa": null,
+ "middlefield, ma, usa": {
+  "lat": 42.3488648,
+  "lng": -73.0153049,
+  "name": "Middlefield, Hampshire County, Massachusetts, 01243, United States",
+  "precision": "hamlet"
  }
 }

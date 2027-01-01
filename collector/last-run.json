@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-31T17:14:31.543Z",
+ "startedAt": "2027-01-01T17:27:49.293Z",
  "base": "ashford-ct",
  "baseLabel": "Ashford, CT",
  "radiusMiles": 100,
@@ -12,7 +12,7 @@
    "name": "Connecticut municipal tax sales (cttaxsales.com)",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 130,
+   "rawParcels": 129,
    "errors": [],
    "notes": [
     "http://cttaxsales.com/wp-content/uploads/2012/10/10%E2%80%99-right-of-way-on-Broadview-Street-Newington-CT.pdf: notice not readable"
@@ -56,7 +56,7 @@
    "name": "Craigslist hartford land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 17,
+   "rawParcels": 20,
    "errors": [],
    "notes": []
   },
@@ -83,7 +83,7 @@
    "name": "Craigslist providence land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 16,
+   "rawParcels": 18,
    "errors": [],
    "notes": []
   },
@@ -92,7 +92,7 @@
    "name": "Craigslist westernmass land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 27,
+   "rawParcels": 28,
    "errors": [],
    "notes": []
   },
@@ -101,7 +101,7 @@
    "name": "Craigslist hudsonvalley land",
    "pagesFetched": 2,
    "pagesSkipped": 0,
-   "rawParcels": 112,
+   "rawParcels": 108,
    "errors": [],
    "notes": []
   },
@@ -115,12 +115,12 @@
    "notes": []
   }
  ],
- "rawParcels": 354,
- "uniqueParcels": 292,
+ "rawParcels": 355,
+ "uniqueParcels": 290,
  "dropped": {
   "smallAcres": 43,
-  "unknownAcres": 122,
-  "structure": 4,
+  "unknownAcres": 120,
+  "structure": 3,
   "noPrice": 1
  },
  "assessor": {
@@ -159,22 +159,22 @@
  ],
  "assessorMatchedKept": 0,
  "geocode": {
-  "lookups": 0,
+  "lookups": 2,
   "cached": 155,
-  "misses": 0
+  "misses": 1
  },
- "insideRadius": 107,
+ "insideRadius": 108,
  "outsideRadius": 8,
  "noCoordinates": 4,
  "estimatedValues": 6,
- "finalParcels": 107,
+ "finalParcels": 108,
  "fetch": {
-  "fetched": 157,
+  "fetched": 156,
   "cached": 0,
   "failed": 0,
   "robotsBlocked": 0
  },
  "extractorStats": null,
- "finishedAt": "2026-12-31T17:18:15.289Z",
- "durationSeconds": 224
+ "finishedAt": "2027-01-01T17:31:32.732Z",
+ "durationSeconds": 223
 }
